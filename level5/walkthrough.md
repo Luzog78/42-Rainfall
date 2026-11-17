@@ -168,7 +168,7 @@ b exit
 run < /tmp/d
 i r $eax
 ```
-And now we can see that the value of the `eax` register is `0x80484a4` which is the address of the `o` function. (we need to print `134513827` characters because the `d` is already counted as 1 character).
+And now we can see that the value of the `eax` register is `0x80484a4` which is the address of the `o` function. (we need to print `134513827` characters because the `\n` at the end of the input is already counted as 1 character).
 
 ```bash
 (gdb) i r $eax
