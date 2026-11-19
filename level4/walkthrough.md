@@ -107,13 +107,13 @@ disassemble main
 >    0x08048456 <+18>:  ret    
 > End of assembler dump.
 >```
-> This function is just here to print
+> This function is just here to call the `printf` function with the first argument of the `n` function as parameter.
 >```
 > Dump of assembler code for function n:
 >    0x08048457 <+0>:   push   %ebp
 >    0x08048458 <+1>:   mov    %esp,%ebp
 >    0x0804845a <+3>:   sub    $0x218,%esp
->    0x08048460 <+9>:   mov    0x8049804,%eax
+>    0x08048460 <+9>:   mov    0x8049804,%eax            ; stdin
 >    0x08048465 <+14>:  mov    %eax,0x8(%esp)
 >    0x08048469 <+18>:  movl   $0x200,0x4(%esp)
 >    0x08048471 <+26>:  lea    -0x208(%ebp),%eax
@@ -122,8 +122,8 @@ disassemble main
 >    0x0804847f <+40>:  lea    -0x208(%ebp),%eax
 >    0x08048485 <+46>:  mov    %eax,(%esp)
 >    0x08048488 <+49>:  call   0x8048444 <p>
->    0x0804848d <+54>:  mov    0x8049810,%eax
->    0x08048492 <+59>:  cmp    $0x1025544,%eax
+>    0x0804848d <+54>:  mov    0x8049810,%eax            ; m
+>    0x08048492 <+59>:  cmp    $0x1025544,%eax           ; 0x1025544 = 16930116
 >    0x08048497 <+64>:  jne    0x80484a5 <n+78>
 >    0x08048499 <+66>:  movl   $0x8048590,(%esp)
 >    0x080484a0 <+73>:  call   0x8048360 <system@plt>
@@ -171,4 +171,4 @@ And this will print the content of the `.pass` file.
 
 <br>
 
-[[<<]](/level1/walkthrough.md) &nbsp; [[Back to main page]](/Readme.md) &nbsp; [[>>]](/level3/walkthrough.md)
+[[<<]](/level3/walkthrough.md) &nbsp; [[Back to main page]](/Readme.md) &nbsp; [[>>]](/level5/walkthrough.md)

@@ -83,22 +83,22 @@ sudo sed -i '/rainfall/d' /etc/hosts
 #### Mandatory
 
 - [x] 1. [level0](./level0/walkthrough.md) ([Flag](./level0/flag))
-- [ ] 2. level1
-- [ ] 3. level2
-- [ ] 4. level3
-- [ ] 5. level4
-- [ ] 6. level5
-- [ ] 7. level6
-- [ ] 8. level7
-- [ ] 9. level8
-- [ ] 10. level9
+- [x] 2. [level1](./level1/walkthrough.md) ([Flag](./level1/flag))
+- [x] 3. [level2](./level2/walkthrough.md) ([Flag](./level2/flag))
+- [x] 4. [level3](./level3/walkthrough.md) ([Flag](./level3/flag))
+- [x] 5. [level4](./level4/walkthrough.md) ([Flag](./level4/flag))
+- [x] 6. [level5](./level5/walkthrough.md) ([Flag](./level5/flag))
+- [x] 7. [level6](./level6/walkthrough.md) ([Flag](./level6/flag))
+- [ ] 8. [level7](./level7/walkthrough.md) ([Flag](./level7/flag))
+- [ ] 9. [level8](./level8/walkthrough.md) ([Flag](./level8/flag))
+- [ ] 10. [level9](./level9/walkthrough.md) ([Flag](./level9/flag))
 
 #### Bonus
 
-- [ ] 11. bonus0
-- [ ] 12. bonus1
-- [ ] 13. bonus2
-- [ ] 14. bonus3
+- [ ] 11. [bonus0](./bonus0/walkthrough.md) ([Flag](./bonus0/flag))
+- [ ] 12. [bonus1](./bonus1/walkthrough.md) ([Flag](./bonus1/flag))
+- [ ] 13. [bonus2](./bonus2/walkthrough.md) ([Flag](./bonus2/flag))
+- [ ] 14. [bonus3](./bonus3/walkthrough.md) ([Flag](./bonus3/flag))
 
 <br><br>
 

@@ -4,8 +4,8 @@ void n() { system("/bin/cat /home/user/level7/.pass"); }
 void m() { puts("Nope"); }
 
 int main(int argc, char **argv) {
-  char* ptr = malloc(64);
-  strcpy(ptr, argv[1]);
-  ((void(*)())ptr)();
+  char* buffer = malloc(64);
+  strcpy(buffer, argv[1]);
+  ((void(*)())buffer)();
   return 0;
 }
