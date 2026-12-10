@@ -166,7 +166,7 @@ disas main
 >     0x08048618 <+292>:   pop    %ebx
 >     0x08048619 <+293>:   pop    %edi
 >     0x0804861a <+294>:   pop    %ebp
->     0x0804861b <+295>:   ret    
+>     0x0804861b <+295>:   ret
 > End of assembler dump.
 > ```
 > There is a lot of code but only 2 things are important:
@@ -198,7 +198,7 @@ cat /home/user/end/.pass
 <br>
 
 ```
-end@RainFall:~$ cat end 
+end@RainFall:~$ cat end
 Congratulations graduate!
 ```
 

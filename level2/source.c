@@ -1,8 +1,3 @@
-int frame_dummy(...)
-{
-	...
-}
-
 void p() {
   char buff[64];
   fflush(stdout);

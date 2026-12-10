@@ -53,10 +53,7 @@ gdb -q ./level9
 info function
 ```
 
-> ```asm
-> All defined functions:
-> 
-> Non-debugging symbols:
+> ```
 > 0x08048464  _init
 > 0x080484b0  __cxa_atexit
 > 0x080484b0  __cxa_atexit@plt
@@ -154,8 +151,8 @@ disas 'N::operator-(N&)'
 >     0x08048690 <+156>:  mov    %eax,(%esp)               ; arg1 = this (obj2)
 >     0x08048693 <+159>:  call   *%edx                     ; (*obj2)(*obj1) -> obj2->operator+(*obj1)
 >     0x08048695 <+161>:  mov    -0x4(%ebp),%ebx
->     0x08048698 <+164>:  leave  
->     0x08048699 <+165>:  ret    
+>     0x08048698 <+164>:  leave
+>     0x08048699 <+165>:  ret
 > End of assembler dump.
 > ```
 > Creates `new N(5)` and `new N(6)`, then calls `obj1->setAnnotation(argv[1])`, and finally calls `obj2->operator+(*obj1)`.
@@ -170,12 +167,12 @@ disas 'N::operator-(N&)'
 >     0x08048705 <+15>:  mov    0xc(%ebp),%edx            ; %edx = int arg
 >     0x08048708 <+18>:  mov    %edx,0x68(%eax)           ; this->val = arg (this + 104)
 >     0x0804870b <+21>:  pop    %ebp
->     0x0804870c <+22>:  ret    
+>     0x0804870c <+22>:  ret
 > End of assembler dump.
 > ```
 > Sets `this->val = arg`.
 
-> ```asm 
+> ```asm
 > Dump of assembler code for function _ZN1N13setAnnotationEPc:  ('N::setAnnotation(char*)')
 >     0x0804870e <+0>:   push   %ebp
 >     0x0804870f <+1>:   mov    %esp,%ebp
@@ -190,13 +187,13 @@ disas 'N::operator-(N&)'
 >     0x0804872c <+30>:  mov    %eax,0x4(%esp)            ; arg2 = s
 >     0x08048730 <+34>:  mov    %edx,(%esp)               ; arg1 = this->annotation
 >     0x08048733 <+37>:  call   0x8048510 <memcpy@plt>    ; memcpy(this->annotation, s, strlen(s)) -> heap overflow
->     0x08048738 <+42>:  leave  
+>     0x08048738 <+42>:  leave
 >     0x08048739 <+43>:  ret                              ; returns this->annotation
 > End of assembler dump.
 > ```
 > Does `memcpy(this->annotation, s, strlen(s))`.
 
-> ```asm 
+> ```asm
 > Dump of assembler code for function _ZN1NplERS_:  ('N::operator+(N&)')
 >     0x0804873a <+0>:   push   %ebp
 >     0x0804873b <+1>:   mov    %esp,%ebp
@@ -206,12 +203,12 @@ disas 'N::operator-(N&)'
 >     0x08048746 <+12>:  mov    0x68(%eax),%eax           ; %eax = other.val
 >     0x08048749 <+15>:  add    %edx,%eax                 ; return this->val + other.val
 >     0x0804874b <+17>:  pop    %ebp
->     0x0804874c <+18>:  ret    
+>     0x0804874c <+18>:  ret
 > End of assembler dump.
 > ```
 > Returns `return this->val + other.val`.
 
-> ```asm 
+> ```asm
 > Dump of assembler code for function _ZN1NmiERS_:  ('N::operator-(N&)')
 >     0x0804874e <+0>:   push   %ebp
 >     0x0804874f <+1>:   mov    %esp,%ebp
@@ -223,7 +220,7 @@ disas 'N::operator-(N&)'
 >     0x0804875f <+17>:  sub    %eax,%ecx                 ; this->val - other.val
 >     0x08048761 <+19>:  mov    %ecx,%eax
 >     0x08048763 <+21>:  pop    %ebp
->     0x08048764 <+22>:  ret    
+>     0x08048764 <+22>:  ret
 > End of assembler dump.
 > ```
 > Returns `return this->val - other.val`.

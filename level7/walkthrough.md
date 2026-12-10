@@ -51,7 +51,7 @@ gdb -q ./level7
 info function
 ```
 
-> ```asm
+> ```
 > 0x0804836c  _init
 > 0x080483b0  printf
 > 0x080483b0  printf@plt
@@ -84,12 +84,13 @@ info function
 > ```
 > `main` and `m` are the interesting functions here.
 
-#### Step 3:
 
+#### Step 3:
 
 - Let's disassemble those functions:
 
 ```bash
+set pagination off
 disas m
 disas main
 ```
@@ -106,7 +107,7 @@ disas main
 >    0x0804850f <+27>:  movl   $0x8049960,0x4(%esp)      ; arg2: 0x8049960 (symbol <c>)
 >    0x08048517 <+35>:  mov    %edx,(%esp)               ; arg1: %edx ("%s - %d\n")
 >    0x0804851a <+38>:  call   0x80483b0 <printf@plt>    ; printf("%s - %d\n", c, time(NULL))
->    0x0804851f <+43>:  leave  
+>    0x0804851f <+43>:  leave
 >    0x08048520 <+44>:  ret
 > End of assembler dump.
 > ```

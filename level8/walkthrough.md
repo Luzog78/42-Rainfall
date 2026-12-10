@@ -63,10 +63,7 @@ gdb -q ./level8
 info function
 ```
 
-> ```asm
-> All defined functions:
-> 
-> Non-debugging symbols:
+> ```
 > 0x080483c4  _init
 > 0x08048410  printf
 > 0x08048410  printf@plt
@@ -106,6 +103,7 @@ info function
 
 - Let's analyze the `main` function:
 ```bash
+set pagination off
 disas main
 ```
 
@@ -248,7 +246,7 @@ disas main
 >     0x08048735 <+465>:  pop    %esi
 >     0x08048736 <+466>:  pop    %edi
 >     0x08048737 <+467>:  pop    %ebp
->     0x08048738 <+468>:  ret    
+>     0x08048738 <+468>:  ret
 > End of assembler dump.
 > ```
 
@@ -267,7 +265,7 @@ So the plan is to:
   ./level8
   ```
   > ```
-  > (nil), (nil) 
+  > (nil), (nil)
   > ```
 2. Use the `auth` command to allocate a first time to avoid segfaults.
   ```bash
@@ -301,7 +299,7 @@ So the plan is to:
   login
   ```
   > ```
-  > $ 
+  > $
   > ```
 
 

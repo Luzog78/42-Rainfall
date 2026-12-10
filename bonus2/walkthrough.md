@@ -52,7 +52,7 @@ gdb -q ./bonus2
 info function
 ```
 
-> ```asm
+> ```
 > 0x08048318  _init
 > 0x08048360  memcmp
 > 0x08048360  memcmp@plt
@@ -148,8 +148,8 @@ disas main
 >     0x0804851c <+152>:   lea    -0x48(%ebp),%eax          ; %eax = &greeting[0]
 >     0x0804851f <+155>:   mov    %eax,(%esp)               ; arg1 = greeting
 >     0x08048522 <+158>:   call   0x8048390 <puts@plt>      ; puts(greeting)
->     0x08048527 <+163>:   leave  
->     0x08048528 <+164>:   ret    
+>     0x08048527 <+163>:   leave
+>     0x08048528 <+164>:   ret
 > End of assembler dump.
 > ```
 
@@ -224,7 +224,7 @@ disas main
 >     0x08048634 <+267>:   pop    %esi
 >     0x08048635 <+268>:   pop    %edi
 >     0x08048636 <+269>:   pop    %ebp
->     0x08048637 <+270>:   ret    
+>     0x08048637 <+270>:   ret
 > End of assembler dump.
 > ```
 > 1. Takes "LANG" from env ==> It must be either "fi" or "nl" to set the language to Finnish or Dutch, respectively. Otherwise, it defaults to English.
@@ -255,7 +255,7 @@ run AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA Aa0Aa1Aa2Aa3Aa4Aa5Aa6Aa7Aa8Aa9Ab0Ab
 
 > ```
 > Hyvää päivää AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAa0Aa1Aa2Aa3Aa4Aa5Aa6Aa7Aa8Aa9Ab
-> 
+>
 > Program received signal SIGSEGV, Segmentation fault.
 > 0x41366141 in ?? ()
 > ```

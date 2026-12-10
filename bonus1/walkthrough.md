@@ -51,7 +51,7 @@ gdb -q ./bonus1
 info function
 ```
 
-> ```asm
+> ```
 > 0x080482d4  _init
 > 0x08048320  memcpy
 > 0x08048320  memcpy@plt
@@ -118,8 +118,8 @@ disas main
 >     0x08048492 <+110>:   movl   $0x8048583,(%esp)         ; arg1 = "/bin/sh" (0x8048583)
 >     0x08048499 <+117>:   call   0x8048350 <execl@plt>     ; execl("/bin/sh", "sh", NULL)
 >     0x0804849e <+122>:   mov    $0x0,%eax                 ; return value = 0
->     0x080484a3 <+127>:   leave  
->     0x080484a4 <+128>:   ret    
+>     0x080484a3 <+127>:   leave
+>     0x080484a4 <+128>:   ret
 > End of assembler dump.
 > ```
 > See the [source.c](./source.c) to understand better.
