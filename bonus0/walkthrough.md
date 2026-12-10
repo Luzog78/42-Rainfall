@@ -83,8 +83,8 @@ info function
 > ```
 > The interesting functions are `main`, `p`, and `pp`. The rest are standard library functions.
 
-#### Step 3:
 
+#### Step 3:
 
 - Let's disassemble those functions:
 

